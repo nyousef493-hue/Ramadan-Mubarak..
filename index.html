@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0f17" />
+    <link rel="manifest" href="manifest.json" />
+    <title>ضياء المسلم</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <!-- الهيدر -->
+        <header class="top-bar">
+            <div>
+                <div class="city" id="locationText">طنطا، مصر</div>
+                <div class="sub-date" id="gregorianDate">جاري التحميل...</div>
+                <div class="hijri-date" id="hijriDate">جاري تحميل التاريخ الهجري...</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+                <div class="live-clock" id="liveClock">--:--:--</div>
+                <button class="pill-btn" style="padding:6px 10px; font-size:0.78rem;"
+                    onclick="openTimingModal()">ضبط</button>
+            </div>
+        </header>
+
+        <!-- المحتوى المتغير حسب التبويب -->
+        <main id="viewContainer" class="view-container"></main>
+
+        <!-- شريط التنقل السفلي -->
+        <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+            <button class="nav-btn active" data-tab="home">الرئيسية</button>
+            <button class="nav-btn" data-tab="mushaf">المصحف</button>
+            <button class="nav-btn" data-tab="audio">الصوتيات</button>
+            <button class="nav-btn" data-tab="adhkar">الأذكار</button>
+            <button class="nav-btn" data-tab="more">المزيد</button>
+        </nav>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

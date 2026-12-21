@@ -1,0 +1,360 @@
+:root {
+    --bg: #0c0f17;
+    --surface: #151a26;
+    --surface-2: #1d2434;
+    --gold: #f5b82e;
+    --gold-soft: rgba(245, 184, 46, 0.16);
+    --text: #f3f5f9;
+    --muted: #9aa4b8;
+    --border: rgba(255, 255, 255, 0.08);
+    --accent-blue: #2b6cb0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    background: #07090e;
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.app-shell {
+    width: 100%;
+    max-width: 440px;
+    min-height: 100vh;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    border-inline: 1px solid var(--border);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: linear-gradient(180deg, #171d2c, var(--bg));
+    border-bottom: 1px solid var(--border);
+}
+
+.city {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--gold);
+}
+
+.sub-date {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.hijri-date {
+    font-size: 0.78rem;
+    color: #e9d8a6;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.live-clock {
+    font-variant-numeric: tabular-nums;
+    background: var(--surface-2);
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--gold-soft);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.view-container {
+    flex: 1;
+    padding: 14px 14px 86px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hero-card {
+    background: radial-gradient(circle at top, rgba(245, 184, 46, 0.18), var(--surface) 65%);
+    border: 1px solid rgba(245, 184, 46, 0.35);
+    border-radius: 18px;
+    padding: 16px;
+    text-align: center;
+}
+
+.next-prayer-label {
+    color: var(--gold);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.countdown {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 6px 0 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+.prayer-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+}
+
+.prayer-slot {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 4px;
+    font-size: 0.72rem;
+}
+
+.prayer-slot.active {
+    border-color: var(--gold);
+    background: var(--gold-soft);
+}
+
+.prayer-slot strong {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.78rem;
+}
+
+.notice-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--gold);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.notice-card small {
+    color: var(--muted);
+    display: block;
+    margin-top: 2px;
+}
+
+.pill-btn {
+    background: var(--gold);
+    color: #111;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.pill-btn.secondary {
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.section-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-top: 4px;
+}
+
+.sections-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 8px;
+    text-align: center;
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.tile:hover {
+    border-color: var(--gold);
+}
+
+.list-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.reader-box {
+    background: #1b1812;
+    border: 1px solid rgba(245, 184, 46, 0.35);
+    border-radius: 16px;
+    padding: 18px;
+    line-height: 2.1;
+    font-size: 1.15rem;
+    color: #f9eed2;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* بوصلة القبلة */
+.compass-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+}
+
+.compass-dial {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #182032 52%, #0e131f 100%);
+    border: 2px solid rgba(245, 184, 46, 0.55);
+    box-shadow: 0 0 28px rgba(245, 184, 46, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.12s linear;
+}
+
+.compass-label {
+    position: absolute;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.compass-label.n {
+    top: 8px;
+    color: var(--gold);
+}
+
+.compass-label.s {
+    bottom: 8px;
+}
+
+.compass-label.e {
+    right: 12px;
+}
+
+.compass-label.w {
+    left: 12px;
+}
+
+.qibla-pointer {
+    position: absolute;
+    top: 18px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 22px solid #22c55e;
+}
+
+.kaaba-center {
+    width: 68px;
+    height: 68px;
+    border-radius: 18px;
+    background: #101216;
+    border: 2px solid var(--gold);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 18px rgba(245, 184, 46, 0.25);
+}
+
+.kaaba-band {
+    width: 100%;
+    height: 11px;
+    background: var(--gold);
+    margin: 4px 0;
+}
+
+/* المسبحة الإلكترونية الدائرية */
+.tasbih-body {
+    margin: 8px auto 14px;
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: linear-gradient(160deg, #1f273a, #111622);
+    border: 2px solid rgba(245, 184, 46, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.55);
+}
+
+.tasbih-center-btn {
+    width: 126px;
+    height: 126px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    background: radial-gradient(circle at top, #ffd166, var(--gold));
+    color: #111;
+    font-size: 1.15rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(245, 184, 46, 0.28);
+    transition: transform 0.08s ease;
+}
+
+.tasbih-center-btn:active {
+    transform: scale(0.94);
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 440px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background: #10141f;
+    border-top: 1px solid var(--border);
+    padding: 6px;
+    gap: 4px;
+}
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    padding: 8px 4px;
+    border-radius: 10px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.nav-btn.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+}
