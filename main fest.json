@@ -11,12 +11,12 @@
   "dir": "rtl",
   "icons": [
     {
-      "src": "./Gemini_Generated_Image_9f7554fXXXX.png",
+      "src": "./icon.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "./Gemini_Generated_Image_9f7554fXXXX.png",
+      "src": "./icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
