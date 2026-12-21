@@ -1,11 +1,11 @@
-const CACHE_NAME = "diya-al-muslim-v2";
+const CACHE_NAME = "diya-al-muslim-v4";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.json",
-  "./Gemini_Generated_Image_9f7554fXXXX.png"
+  "./icon.png"
 ];
 
 self.addEventListener("install", (event) => {
