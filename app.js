@@ -938,3 +938,10 @@ setInterval(updateClockAndDates, 1000);
 fetchAllSurahs();
 initLocationAndPrayers();
 switchTab("home");
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+
+          
