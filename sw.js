@@ -1,5 +1,12 @@
-const CACHE_NAME = "diya-al-muslim-v1";
-const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./icon.png"];
+const CACHE_NAME = "diya-al-muslim-v2";
+const ASSETS = [
+  "./",
+  "./index.html",
+  "./styles.css",
+  "./app.js",
+  "./manifest.json",
+  "./Gemini_Generated_Image_9f7554fXXXX.png"
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
